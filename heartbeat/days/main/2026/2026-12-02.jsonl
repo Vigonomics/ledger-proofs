@@ -1,1 +1,2 @@
 {"chain":"main","chain_head":"ab377ed5f85a67367a1e500023a7fc60b33159969d8aa26986aab3a119c0d33d","chain_head_seq":819,"format":"vig-anchor-heartbeat-v1","hour":"2026-12-02T00:00:00Z","n_picks_hour":10,"published_at":"2026-12-02T01:07:44Z","publisher":"vig_ledger.anchor/2"}
+{"chain":"main","chain_head":"ab377ed5f85a67367a1e500023a7fc60b33159969d8aa26986aab3a119c0d33d","chain_head_seq":819,"format":"vig-anchor-heartbeat-v1","hour":"2026-12-02T01:00:00Z","n_picks_hour":0,"published_at":"2026-12-02T02:07:11Z","publisher":"vig_ledger.anchor/2"}
