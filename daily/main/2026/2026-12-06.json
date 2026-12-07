@@ -1,0 +1,61 @@
+{
+ "chain": "main",
+ "chain_head": "4b595fff5a62b494b717b993176e25858bb3b6386c017f78a911c65c832f6c1b",
+ "day": "2026-12-06",
+ "day_root": "c2601551c4c3d57582e22f5e49307bf8f8ca1c8f92722ef2e01f5ad892186a68",
+ "first_seq": 892,
+ "format": "vig-anchor-day-v1",
+ "hours": [
+  {
+   "file": "roots/main/2026/12/06/2026-12-06T00Z.json",
+   "hour": "2026-12-06T00:00:00Z",
+   "merkle_root": "5309cad9937f0e74c5d29e510995cfa90e399f43fb3b056b72958700b13734d8",
+   "sha256": "744ca2eb2d9baa855c1f4b5f355e8345b3f31e257715ed70cd6031a0f1393a16"
+  },
+  {
+   "file": "roots/main/2026/12/06/2026-12-06T06Z.json",
+   "hour": "2026-12-06T06:00:00Z",
+   "merkle_root": "2a6d1dfe31030dd4c9270d092b7519c60795001386b6f52fe15072625b88df53",
+   "sha256": "ed6cfa6ffc3ee687077a6c2c805eee3ada7c9e529ec2d4b1636d0371588149ff"
+  },
+  {
+   "file": "roots/main/2026/12/06/2026-12-06T08Z.json",
+   "hour": "2026-12-06T08:00:00Z",
+   "merkle_root": "e4250d2fb29fe1b74c0fa2f1b631b4d22ea05a934898deee223f5a4a7e5f07dd",
+   "sha256": "9fda6eb100a84e20a06bc7541148355732c88b9eae425f0924c040914d6ed83d"
+  },
+  {
+   "file": "roots/main/2026/12/06/2026-12-06T12Z.json",
+   "hour": "2026-12-06T12:00:00Z",
+   "merkle_root": "41e0f0125f4812f99f89774bf80e10a1ec2c04970ee73d5fb1af4556b7ec207e",
+   "sha256": "ba3b4ae851a0fe42b8a851e3b1f66d18d809f6fc899d9211debaa62742473d03"
+  },
+  {
+   "file": "roots/main/2026/12/06/2026-12-06T13Z.json",
+   "hour": "2026-12-06T13:00:00Z",
+   "merkle_root": "a9ba33f7954676bea1fbdbe48eaede6a2b1908f3118fef8a93cbda7b019c54f2",
+   "sha256": "ed097db3ad9d239af3e60395f2bfcc643261cdb61f8828ac351226276478ba40"
+  },
+  {
+   "file": "roots/main/2026/12/06/2026-12-06T14Z.json",
+   "hour": "2026-12-06T14:00:00Z",
+   "merkle_root": "c49f3201e897cc8aec088edd0cdb7e0f4e405a4cfc4444e93f627272895d1ceb",
+   "sha256": "1f11036ebce0af090f3fb6b8794fde3377ea537c162ad7f364e8aff72b02c67a"
+  },
+  {
+   "file": "roots/main/2026/12/06/2026-12-06T15Z.json",
+   "hour": "2026-12-06T15:00:00Z",
+   "merkle_root": "f9cae538e77a5bf257c9e58fd68ca5b97d3ccce9b65a11b8be1e81b905d794bc",
+   "sha256": "0e9e809cf1dd088288efee55c30e346938dfc9eb98938ae72a6d8bdb5b984e2d"
+  },
+  {
+   "file": "roots/main/2026/12/06/2026-12-06T16Z.json",
+   "hour": "2026-12-06T16:00:00Z",
+   "merkle_root": "1f455e5b778d59213cd67b97fa2d292398ed1a0639dcc17c612ff344d9fca95b",
+   "sha256": "2e03b5ca54a7ec0c2b27d3d306a8ad55f112970ffd4b342d931dd9f632edca94"
+  }
+ ],
+ "hours_merkle_root": "68561c2660c7dcb201aa41ba40e85b1303183b86b657b2a5d0f5329eb433e27a",
+ "last_seq": 913,
+ "n_picks": 22
+}
