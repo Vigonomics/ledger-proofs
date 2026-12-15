@@ -1,10 +1,10 @@
 {
  "chain": "main",
- "chain_head": "14adbc47795b1d39ef23421e422f5da8bfb564618192f5774a5c60ff5301765e",
- "chain_head_seq": 1083,
+ "chain_head": "091f69040868d5b8f0138e1c0a44013e6b72acff29e74a7e3400f1ac98290300",
+ "chain_head_seq": 1085,
  "format": "vig-anchor-heartbeat-v1",
- "hour": "2026-12-15T20:00:00Z",
- "n_picks_hour": 0,
- "published_at": "2026-12-15T21:07:52Z",
+ "hour": "2026-12-15T21:00:00Z",
+ "n_picks_hour": 2,
+ "published_at": "2026-12-15T22:07:13Z",
  "publisher": "vig_ledger.anchor/2"
 }
