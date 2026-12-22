@@ -1,0 +1,55 @@
+{
+ "chain": "main",
+ "chain_head": "74f54e5ad10ccc1f25625cd7217c28b0802b0453a86ed1f2d383a8d561d4a0b4",
+ "day": "2026-12-21",
+ "day_root": "b225ab01f6896acae6f77ce3f7eafb894bbae672395d2b409b098806cddfe3e9",
+ "first_seq": 1187,
+ "format": "vig-anchor-day-v1",
+ "hours": [
+  {
+   "file": "roots/main/2026/12/21/2026-12-21T00Z.json",
+   "hour": "2026-12-21T00:00:00Z",
+   "merkle_root": "5334918e886413e77addfe06ec8802b44d863725340d041228a8f10afe23c3f8",
+   "sha256": "25f4046a76f9025e243675df376f2445eb288b994cc310e6a95ac18a7b49a3b1"
+  },
+  {
+   "file": "roots/main/2026/12/21/2026-12-21T08Z.json",
+   "hour": "2026-12-21T08:00:00Z",
+   "merkle_root": "aff95d2f03cf230524bf692ddafa2e33efe6b6a910f6982834e0e86a962679e8",
+   "sha256": "ba59db555745875592b98ceb9420185bbb1a4bfa5dd87a4a2eb78515e78c8f43"
+  },
+  {
+   "file": "roots/main/2026/12/21/2026-12-21T10Z.json",
+   "hour": "2026-12-21T10:00:00Z",
+   "merkle_root": "2281ee6f8d727615488b4670b6457f4fddc9130b8291a0e7af552d893e3d1d26",
+   "sha256": "0adf78d3fb4988a4398fdb474dbf78a77cbf5a5f426827b6d8cdba992741964b"
+  },
+  {
+   "file": "roots/main/2026/12/21/2026-12-21T11Z.json",
+   "hour": "2026-12-21T11:00:00Z",
+   "merkle_root": "9618be18371dce96861b1dbb08c1e1b20902242b9d944fa4ca7fc4f0b6e6007f",
+   "sha256": "851c18cf5832db21a85297e4f6a3ff2b97b5a77f907da3cb2b6a86e37e19fede"
+  },
+  {
+   "file": "roots/main/2026/12/21/2026-12-21T12Z.json",
+   "hour": "2026-12-21T12:00:00Z",
+   "merkle_root": "4ace0112f5ef23513c4a8421129361b03931921e1ceaae704207ef220b703a02",
+   "sha256": "64b6b9126ddf81373fdaf1eee144375652d15b9affe7305f3b5e650440c01315"
+  },
+  {
+   "file": "roots/main/2026/12/21/2026-12-21T13Z.json",
+   "hour": "2026-12-21T13:00:00Z",
+   "merkle_root": "5737d9b84c92fdcce5a2a0cbb86c48e9455ad025dbacb988f069f193da55b744",
+   "sha256": "179d67dfc9034e3ba59325482c725c6859cfd9b9f50af17f8b380b344da0a01c"
+  },
+  {
+   "file": "roots/main/2026/12/21/2026-12-21T17Z.json",
+   "hour": "2026-12-21T17:00:00Z",
+   "merkle_root": "b86468abfe66747d293d1286940cfb29b5e8a18317a7a60d1da213de4ff34758",
+   "sha256": "9e54becde008a72d39ee3b7e231b36ab076e32b4f7c96a22b300328c98a5ede2"
+  }
+ ],
+ "hours_merkle_root": "e3f081216edc6bc033c82414a1270a46d5804d7091c3d51ac72f4737f131ef89",
+ "last_seq": 1207,
+ "n_picks": 21
+}
