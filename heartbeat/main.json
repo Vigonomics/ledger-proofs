@@ -3,8 +3,8 @@
  "chain_head": "c7262c675df649d75f80642c11b696e0de15aea7ec7e132d139de0b8cda87f8c",
  "chain_head_seq": 1239,
  "format": "vig-anchor-heartbeat-v1",
- "hour": "2026-12-23T09:00:00Z",
+ "hour": "2026-12-23T10:00:00Z",
  "n_picks_hour": 0,
- "published_at": "2026-12-23T10:07:58Z",
+ "published_at": "2026-12-23T11:07:23Z",
  "publisher": "vig_ledger.anchor/2"
 }
