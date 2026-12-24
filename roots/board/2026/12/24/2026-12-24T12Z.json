@@ -1,0 +1,20 @@
+{
+ "chain": "board",
+ "chain_head": "50a8b0c146176c8205cf557a74fc7c6ef15992f8ae0dcc15e4ec4d4f5fc02e9c",
+ "first_seq": 176837,
+ "format": "vig-anchor-hour-v1",
+ "hour": "2026-12-24T12:00:00Z",
+ "last_seq": 176842,
+ "merkle": "rfc6962-sha256",
+ "merkle_root": "f54731202ae0324eeb9ba44299a4b078be3b5fd2d8840a673a187b357a4ae463",
+ "n_picks": 6,
+ "prev_chain_head": "e40c76b873f31e5a34a810df79897f368df22933e294570578df5c58fe0cfa09",
+ "row_hashes": [
+  "4884bc1aa65f8bdbd2a2d3a49373d7f437cac85151394638deb77f5d19e0805f",
+  "5fd1e44c2e2a9dc164539f0a8953edc0fb2001cd0e1f3a225542396027d92f9a",
+  "29950dcdb0777864b1d8452326d05c571d27865216376160c117d87ad58725d6",
+  "6e5c8cb9eedb4dd2a0ed02361e89dfb93af2fca4c2a2025c45cfe94690a9d09e",
+  "c398930169d7165154309199f3a1764f0fd17c5ca533bfe41209f42fbd9e74e9",
+  "50a8b0c146176c8205cf557a74fc7c6ef15992f8ae0dcc15e4ec4d4f5fc02e9c"
+ ]
+}
