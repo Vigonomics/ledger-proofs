@@ -1,0 +1,49 @@
+{
+ "chain": "main",
+ "chain_head": "716c70642915dffa61e133f64a136beadf9ed7aeddccedbada252d2aaf5ff593",
+ "day": "2026-12-25",
+ "day_root": "618753c5b48b24d40d1b971f6e7d9811910bfe29c919e1cead7fcf80a648db2b",
+ "first_seq": 1257,
+ "format": "vig-anchor-day-v1",
+ "hours": [
+  {
+   "file": "roots/main/2026/12/25/2026-12-25T00Z.json",
+   "hour": "2026-12-25T00:00:00Z",
+   "merkle_root": "191afa34e0767f7f28891260b5a46bb8274a3b6e7231acc0fee774d35892cfe6",
+   "sha256": "4abb6efb92b9d13c02d73cc43acb8f5d547b85ca68af2ca50629baab0ffc7182"
+  },
+  {
+   "file": "roots/main/2026/12/25/2026-12-25T05Z.json",
+   "hour": "2026-12-25T05:00:00Z",
+   "merkle_root": "3ca364b6109b2c426af79a9fa4b6f3e8558ef410a617a9967826afd07687ec90",
+   "sha256": "966d4e92d55274385d41054aa110ef8fd455e1caa479a401156ff0bdfd7cfe55"
+  },
+  {
+   "file": "roots/main/2026/12/25/2026-12-25T06Z.json",
+   "hour": "2026-12-25T06:00:00Z",
+   "merkle_root": "2a2494695b90cc80d3077bb5e8d825bc1fc76e1622c50c449cf61504e70eaa21",
+   "sha256": "73ae276cde5205914df0c5220e2a0bd283a33099ec67a06e84fc12516b6bc9d3"
+  },
+  {
+   "file": "roots/main/2026/12/25/2026-12-25T07Z.json",
+   "hour": "2026-12-25T07:00:00Z",
+   "merkle_root": "25e20d8d8f67c58904e558855c4a8fa062b4b82659c21c495bbc7c76681e2a8f",
+   "sha256": "7fe73cbaaa24f97473cf8a7b2b876a6434aa7bc11d8a50dd5dde47013cc21c52"
+  },
+  {
+   "file": "roots/main/2026/12/25/2026-12-25T09Z.json",
+   "hour": "2026-12-25T09:00:00Z",
+   "merkle_root": "d429cfdeb5c359ce027a1bdd802730bc536cc135df6602bba1de35d8d5d713ac",
+   "sha256": "8e7a9909b6b7b64fee05d3d16794c9265357045743991a03cc10563de56d2079"
+  },
+  {
+   "file": "roots/main/2026/12/25/2026-12-25T18Z.json",
+   "hour": "2026-12-25T18:00:00Z",
+   "merkle_root": "906583cfaf20452f903c6a6e0212551be2474ad479096c69830ca879e65b8b3a",
+   "sha256": "4dccc3e8b3826d414b416fd709d4961e52631104980641ce2b67490e7a41df92"
+  }
+ ],
+ "hours_merkle_root": "272d2289641521952ab9eee94fd1617d7005a82d47501664dfa821fd8beaf6cf",
+ "last_seq": 1267,
+ "n_picks": 11
+}
