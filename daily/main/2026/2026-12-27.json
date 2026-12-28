@@ -1,0 +1,31 @@
+{
+ "chain": "main",
+ "chain_head": "9b27ea82167d68227fd986265790a62a78ab055815c134e6ca01950de53894cd",
+ "day": "2026-12-27",
+ "day_root": "3ab659bab3d22b72c2103a86227240d66eda63b74459e287e7c5bf9a44cbd6bb",
+ "first_seq": 1280,
+ "format": "vig-anchor-day-v1",
+ "hours": [
+  {
+   "file": "roots/main/2026/12/27/2026-12-27T00Z.json",
+   "hour": "2026-12-27T00:00:00Z",
+   "merkle_root": "44b8ff842239e7507a461fd6cb4f19f0acc70b5ebeda8ff18ae7379570424f54",
+   "sha256": "f7cb1bc2441c9eadb7b35ca94fbfd9e694814ee9d36e0b15fc85968605747010"
+  },
+  {
+   "file": "roots/main/2026/12/27/2026-12-27T07Z.json",
+   "hour": "2026-12-27T07:00:00Z",
+   "merkle_root": "e07b04d70cc5f3fdce250358cc19d0c013de823a67f1977bc05d8ce8dab56459",
+   "sha256": "09e1c97ffb53da8539b87ee4d0e09d21cac8270d4bfc9a131884166be736a633"
+  },
+  {
+   "file": "roots/main/2026/12/27/2026-12-27T15Z.json",
+   "hour": "2026-12-27T15:00:00Z",
+   "merkle_root": "ac1a047e402c510201e057c0357ba2bb1009c9a0368049ce16167c540a6ff717",
+   "sha256": "15735ccfe0396188fac81da86fe3fef7af8bc8568077bbad31c84978225478ed"
+  }
+ ],
+ "hours_merkle_root": "ed7d0e397efb762def816e617224a42a840da7fc6ebe89f19d99c8f80fe93b7c",
+ "last_seq": 1291,
+ "n_picks": 12
+}
