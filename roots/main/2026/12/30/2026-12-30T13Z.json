@@ -1,0 +1,19 @@
+{
+ "chain": "main",
+ "chain_head": "b78d34835983d092efd07cea5847f9c99d1d9ef10418b4baaabd04d21b9cccc3",
+ "first_seq": 1342,
+ "format": "vig-anchor-hour-v1",
+ "hour": "2026-12-30T13:00:00Z",
+ "last_seq": 1346,
+ "merkle": "rfc6962-sha256",
+ "merkle_root": "bd28897d6984649baeb13c45c4958dd682a87346b4867d2b1002a9bbe03bac65",
+ "n_picks": 5,
+ "prev_chain_head": "cf602098c6e00a037476ca729aaaca640dca0820333693cf61cce49d072df588",
+ "row_hashes": [
+  "f13e8e6f3b4bba9dd38413c1d3749bedf1f98e4285055e6dbbd94cced07a3556",
+  "cceae0519ebe408cdd0d92bb3297a840229957a4c3554e480edebcdf3f7a9688",
+  "74515b90620bdb7f4f8b66e26ba28bdcb3c92e6f591d2b829fd2b456381c13af",
+  "9f713b8a06f6565602dc69e13e497caee30cb4a7f74b6ba2a1b438c70413676f",
+  "b78d34835983d092efd07cea5847f9c99d1d9ef10418b4baaabd04d21b9cccc3"
+ ]
+}
