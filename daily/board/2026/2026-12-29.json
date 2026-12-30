@@ -1,0 +1,157 @@
+{
+ "chain": "board",
+ "chain_head": "f837058aba6e111f8d49694ca7ca13900273ec6a380854c77bcd39276e87e422",
+ "day": "2026-12-29",
+ "day_root": "a79044f3f48ac3ebbb6c844b6aa1b1dcf6959ad0f2fed510bfd7fb39e39f8936",
+ "first_seq": 188230,
+ "format": "vig-anchor-day-v1",
+ "hours": [
+  {
+   "file": "roots/board/2026/12/29/2026-12-29T00Z.json",
+   "hour": "2026-12-29T00:00:00Z",
+   "merkle_root": "a6685071ee284afeecff4b4c2eb5e000ee93cbea7c581e2b812242ffcd00d99c",
+   "sha256": "e37f556a118eedaa1eb081158305a8278d7b8a59856f0d4fc96ea65ce0abb4ce"
+  },
+  {
+   "file": "roots/board/2026/12/29/2026-12-29T01Z.json",
+   "hour": "2026-12-29T01:00:00Z",
+   "merkle_root": "d854bd8a67d6ef84c8fe36fa5f4933b616662e68f9168a8842d0ade30fa35a51",
+   "sha256": "4fbea144c29138e7a5a336a4f48bc1ebb989320d668da09c37cfabc1b0e144e1"
+  },
+  {
+   "file": "roots/board/2026/12/29/2026-12-29T02Z.json",
+   "hour": "2026-12-29T02:00:00Z",
+   "merkle_root": "fb821911ca6cdc6b409d26a086bdf9a5808c28ca499228b3113e29dfc85bd605",
+   "sha256": "0948113e66265b0d99fec113855b10ee84502d76d8adab273c745e9d41019006"
+  },
+  {
+   "file": "roots/board/2026/12/29/2026-12-29T03Z.json",
+   "hour": "2026-12-29T03:00:00Z",
+   "merkle_root": "45620932eef3de29008df9aa722839ff620acdf2921c76bd9cc0abce727dd0bb",
+   "sha256": "0ff9f1987b123dc3336ee553b858960b9eb1a18232137d0d32235b83010d1ef8"
+  },
+  {
+   "file": "roots/board/2026/12/29/2026-12-29T04Z.json",
+   "hour": "2026-12-29T04:00:00Z",
+   "merkle_root": "f7826ea5a454c0e3cf681a99471ee9a44cd9924a712c0239f0b7e76c64a5a390",
+   "sha256": "d2ab510d1bc09868a556d41a7b9d98d3de5564b05a2c17b9f4aef4904d0fce0c"
+  },
+  {
+   "file": "roots/board/2026/12/29/2026-12-29T05Z.json",
+   "hour": "2026-12-29T05:00:00Z",
+   "merkle_root": "f8f84381b98befc56085cd4082b5fa785f672097d215a57a0ca9c0100ee9cc8c",
+   "sha256": "afbfbbc84105ebb4be326334507e704faf01860e2ee370498db6e73fa7ba8a02"
+  },
+  {
+   "file": "roots/board/2026/12/29/2026-12-29T06Z.json",
+   "hour": "2026-12-29T06:00:00Z",
+   "merkle_root": "113c5796a1d0e146cc97a8d818927b102eaaa5b8966ff43bdf1f0808b0ac2b91",
+   "sha256": "9224a4b0db448a1f2e8cdb4fb7054169c75c84df130cb47aa5ffced63eff6d06"
+  },
+  {
+   "file": "roots/board/2026/12/29/2026-12-29T07Z.json",
+   "hour": "2026-12-29T07:00:00Z",
+   "merkle_root": "404abc3ac3598bd8623df60127ffbceee23206783ba8cbfd3dea8caec827ed6d",
+   "sha256": "e5f4199ab2e667e3bedb0460304a774cbd59cf5475fbe8f71005f4a5047dcb45"
+  },
+  {
+   "file": "roots/board/2026/12/29/2026-12-29T08Z.json",
+   "hour": "2026-12-29T08:00:00Z",
+   "merkle_root": "008fbe78d7757508a01c2cbf7fe020e41ff61c8bafa62179d17e8524ba5e6c95",
+   "sha256": "e2fa41f381d77e2fba5cadd6ba7c31cb4e3201ad6e839183b6acf79f4b6310dd"
+  },
+  {
+   "file": "roots/board/2026/12/29/2026-12-29T09Z.json",
+   "hour": "2026-12-29T09:00:00Z",
+   "merkle_root": "e17e594cb1c846dd9e89b13230b851632998411cf9d0ff2ede9ee20152a659a9",
+   "sha256": "246a1268f2a9cd172f988e6a0da76aee02e6ae30e113be7ae030f96c5613358e"
+  },
+  {
+   "file": "roots/board/2026/12/29/2026-12-29T10Z.json",
+   "hour": "2026-12-29T10:00:00Z",
+   "merkle_root": "c5bec7b2fa7031b8bd585fee7636f9fcca1f105d9f7a542ba29eef92fee0e1bc",
+   "sha256": "9b5844cf6a590594d8241ac910d5b974419d8d6ac125031a8836fa2836f1fc9f"
+  },
+  {
+   "file": "roots/board/2026/12/29/2026-12-29T11Z.json",
+   "hour": "2026-12-29T11:00:00Z",
+   "merkle_root": "bdb2fca8e4ccf731684cebcea11e2241b86caa0b165ad093c87826628df060ab",
+   "sha256": "b08647881f1748dcddf60a30e5a0ef48def0ceabcddd264b50ad97ad5e345abc"
+  },
+  {
+   "file": "roots/board/2026/12/29/2026-12-29T12Z.json",
+   "hour": "2026-12-29T12:00:00Z",
+   "merkle_root": "5027dd6cd8ce47d9c6a96a22eb5924be9601236dd31583056fbb416232e7bd84",
+   "sha256": "e05e46e7d0d194cdf4ca17b30f7dc59550705e2aefe9ca453077865ee64c9825"
+  },
+  {
+   "file": "roots/board/2026/12/29/2026-12-29T13Z.json",
+   "hour": "2026-12-29T13:00:00Z",
+   "merkle_root": "83c86739961a0295e47e01eeb5187c334239547881b0cc42d5bde4d0702d9e37",
+   "sha256": "56748b63d9f5dcc6d44ae354d7e162f260c7762af18a6116319acaf75af1bbf4"
+  },
+  {
+   "file": "roots/board/2026/12/29/2026-12-29T14Z.json",
+   "hour": "2026-12-29T14:00:00Z",
+   "merkle_root": "acfdbb9a27083d4643029db3f2ac705c06f09f8a8cdb4239c389dfababb2f541",
+   "sha256": "36a70dae7737bae73f04e3b49b8fc5616b4f7e7137b29e1f44d974d4100d4ef5"
+  },
+  {
+   "file": "roots/board/2026/12/29/2026-12-29T15Z.json",
+   "hour": "2026-12-29T15:00:00Z",
+   "merkle_root": "2b2db4d80717ff451727d1de4ecae800daf6ede84767155c485f4472d81e2231",
+   "sha256": "0d6fc4c3f3a681a3d0f0fe5304f20be49e409baa8357a147ee1a6405d8a63fc2"
+  },
+  {
+   "file": "roots/board/2026/12/29/2026-12-29T16Z.json",
+   "hour": "2026-12-29T16:00:00Z",
+   "merkle_root": "7e78f988c6b1a040685cacca217b48e3439260982ca29acccd922fe9209e6b73",
+   "sha256": "f2c88d422ca9d841bba96d3405bf75e3dafd47633a4972284cab0bda908ad0b1"
+  },
+  {
+   "file": "roots/board/2026/12/29/2026-12-29T17Z.json",
+   "hour": "2026-12-29T17:00:00Z",
+   "merkle_root": "df0e8fcb4a29a5f53d7d41df114bf56adcdc725ba882ad5ea27c6367977cb70d",
+   "sha256": "1b9723a15270dc5c84e2efc559baa3ccab72f91ec07d0e4c2bbfc3036bbb9b18"
+  },
+  {
+   "file": "roots/board/2026/12/29/2026-12-29T18Z.json",
+   "hour": "2026-12-29T18:00:00Z",
+   "merkle_root": "5289ec20e6700160be94e6d4cbe2fb8290e1848ebd1cd82a9113c6b359ebe039",
+   "sha256": "409a9c3301ec91b808d9c7012fa733bdff30b6bcb9f053fa734975c61802f92e"
+  },
+  {
+   "file": "roots/board/2026/12/29/2026-12-29T19Z.json",
+   "hour": "2026-12-29T19:00:00Z",
+   "merkle_root": "2aa730d542be510c2665180cacc5e7391a9e4645dc9294a9193b4cfdc962da86",
+   "sha256": "7d7fce05ae94537932f700e3af13f3a95cefadfcda497aa92e5370a0a627c81b"
+  },
+  {
+   "file": "roots/board/2026/12/29/2026-12-29T20Z.json",
+   "hour": "2026-12-29T20:00:00Z",
+   "merkle_root": "01e6107b012214645bad5660e28de8c893ccab2999c516fbf83bd79fb1c73579",
+   "sha256": "f902e08c73aeadab6044131b0422c37e11d03bc4ad3591b6251f18e76038ef5c"
+  },
+  {
+   "file": "roots/board/2026/12/29/2026-12-29T21Z.json",
+   "hour": "2026-12-29T21:00:00Z",
+   "merkle_root": "22bcb93cca434876a845c6a040aad522c7a7a22bd0c4f3a59790e07e6c0cddb5",
+   "sha256": "0b52fd386ffbe20b8b0cfbf1c1060b3cee50345bc6d255271012ae031fd31a3f"
+  },
+  {
+   "file": "roots/board/2026/12/29/2026-12-29T22Z.json",
+   "hour": "2026-12-29T22:00:00Z",
+   "merkle_root": "fd8c9b37df2a96c64759c1b6ed1443075d3fe928a6f66cd88747af9bcab42237",
+   "sha256": "ad640e79a8265c49e077a693f45b7ac6f5280273d78a30e6eee44662bb2879ae"
+  },
+  {
+   "file": "roots/board/2026/12/29/2026-12-29T23Z.json",
+   "hour": "2026-12-29T23:00:00Z",
+   "merkle_root": "29b691a21d64d7882e76d0a1da9ff4958d8f6c8a7746294ffc8fd0bddbd61b99",
+   "sha256": "54ba87fbd60494ed739b14b0f0619aa2a9e049bc3a9fcc8628fa0f4ec4b7ac07"
+  }
+ ],
+ "hours_merkle_root": "327580c2b2383aecf5fa4b42a658e7afabc35f5e0f98a1d50edbe867299e3371",
+ "last_seq": 191960,
+ "n_picks": 3731
+}
