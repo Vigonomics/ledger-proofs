@@ -1,10 +1,10 @@
 {
  "chain": "board",
- "chain_head": "039b1b08fa958108150493e46985c91dcc29b1542297e24d3d98f5843bb04ab9",
- "chain_head_seq": 192413,
+ "chain_head": "92a965543aed2de1f2d69ba9dee14b318629ae5b4dface1e553731fcbece6988",
+ "chain_head_seq": 192448,
  "format": "vig-anchor-heartbeat-v1",
- "hour": "2026-12-30T04:00:00Z",
- "n_picks_hour": 52,
- "published_at": "2026-12-30T05:07:12Z",
+ "hour": "2026-12-30T05:00:00Z",
+ "n_picks_hour": 35,
+ "published_at": "2026-12-30T06:07:27Z",
  "publisher": "vig_ledger.anchor/2"
 }
